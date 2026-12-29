@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<!--
+  Client Success Cohort landing page (97Retention)
+  DEVELOPER NOTES
+  - Fonts load from Google Fonts.
+  - Registration (#register) uses the GoHighLevel form provided by Brett.
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Client Success Cohort | 97retention</title>
+<link rel="canonical" href="https://97retention.com/cohort">
+<link href="https://97retention.com/favicon.svg" rel="icon" type="image/svg+xml">
+<meta property="og:title" content="Client Success Cohort | 97retention">
+<meta property="og:url" content="https://97retention.com/cohort">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--page:light-dark(#fff,#1b1f21);--paper:light-dark(#FBF6E3,#2a2a24);--ink:light-dark(#22282B,#ECEAE3);--body:light-dark(#4A4F52,#C9C7BF);--red:light-dark(#C63A31,#E3665D);--green:#2E7A55;--green-deep:#24603F;--grey:light-dark(#8A8578,#A29D90);--rule:light-dark(#E2DED2,#3a3f41);--card:light-dark(#F4F2EC,#252a2c);--card-b:light-dark(#E4E0D6,#363b3d);--mist:light-dark(#F2F1EC,#212527);--serif:"Source Serif 4",Georgia,serif;--sans:"Source Sans 3",-apple-system,"Segoe UI",Helvetica,Arial,sans-serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--page);color:var(--ink);font:18px/1.55 var(--sans);overflow-x:clip}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+h1,h2,h3{font-family:var(--serif);font-weight:600;margin:0;line-height:1.08}
+h1{font-size:clamp(2.4rem,6vw,4rem);letter-spacing:-.025em}
+h2{font-size:clamp(1.9rem,4vw,2.6rem);letter-spacing:-.018em}
+h3{font-size:1.35rem;letter-spacing:-.01em}
+p{margin:0}
+.wrap{max-width:70rem;margin:0 auto;padding:0 clamp(1.15rem,4vw,2.25rem)}
+.measure{max-width:38rem;margin-inline:auto}
+section{padding:clamp(3.5rem,8vw,6rem) 0}
+.kicker{font-size:.72rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--red);margin-bottom:.9rem}
+.center{text-align:center}
+.lede{font-size:1.15rem;color:var(--body);margin-top:1.1rem}
+.red{color:var(--red)}
+.btn{display:inline-block;background:var(--green);color:#fff;font:600 1rem/1.2 var(--sans);padding:.95rem 1.4rem;border-radius:3px;text-decoration:none;border:0;cursor:pointer;min-height:44px}
+.btn:hover{background:var(--green-deep)}
+.btn:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.fine{font-size:.88rem;color:var(--grey);margin-top:.7rem}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+<style>.cohort-ghl{max-width:44rem;margin:2.4rem auto 0}</style>
+</head>
+<body>
+
+<style>
+header{position:sticky;top:0;z-index:5;background:var(--page);border-bottom:1px solid var(--rule)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:60px;flex-wrap:wrap}
+.logo{display:flex;align-items:baseline;gap:.45rem;text-decoration:none;color:var(--ink)}
+.logo b{font:700 1.45rem var(--serif);color:var(--red)}
+.logo span{font-size:.62rem;letter-spacing:.3em;font-weight:600}
+nav{display:flex;align-items:center;gap:1.4rem;font-size:.95rem}
+nav a{color:var(--ink);text-decoration:none}
+nav a:hover{text-decoration:underline}
+nav .btn{padding:.5rem .85rem;font-size:.92rem;color:#fff;text-decoration:none}
+@media(max-width:760px){nav a:not(.btn){display:none}}
+</style>
+<header><div class="wrap bar">
+  <a class="logo" aria-label="97retention, home" href="https://97retention.com/"><span class="mark">97%</span><span class="word">retention</span></a>
+  <nav>
+    <a href="#vision">The vision</a>
+    <a href="#how">How it works</a>
+    <a href="#roadmap">The roadmap</a>
+    <a href="#result">The result</a>
+    <a href="#pricing">Pricing</a>
+    <a class="btn" href="#register">Reserve your seat</a>
+  </nav>
+</div></header>
+
+<style>
+.hero{padding-top:clamp(3rem,7vw,5rem);padding-bottom:clamp(3rem,6vw,4.5rem)}
+.hero .lede{max-width:34rem;margin-inline:auto}
+.hero .cta{margin-top:1.8rem}
+.journey{max-width:56rem;margin:2.8rem auto 0;background:#FBF6E3;border:2px solid #22282B;padding:clamp(1.25rem,3vw,2rem);color:#22282B;text-align:center}
+.journey .cap{font:600 1.15rem var(--serif);margin-bottom:1.6rem}
+.track{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));position:relative}
+.track::before{content:"";position:absolute;left:10%;right:10%;top:21px;height:3px;background:#22282B}
+.track li{position:relative;padding:0 .35rem}
+.dot{width:44px;height:44px;border-radius:50%;background:#fff;border:3px solid #22282B;display:grid;place-items:center;margin:0 auto .8rem;font:700 1.1rem var(--serif);position:relative}
+.track .end .dot{background:#C63A31;border-color:#C63A31;color:#fff}
+.track b{display:block;font-size:.9rem;letter-spacing:.04em;text-transform:uppercase;line-height:1.25}
+.track .end b{color:#C63A31}
+.track span{display:block;font-size:.85rem;color:#8A8578;margin-top:.2rem}
+.ramp{margin-top:1.8rem}
+.ramp div{height:6px;border-radius:3px;background:linear-gradient(90deg,#C63A31,#2E7A55)}
+.ramp p{display:flex;justify-content:space-between;font-size:.88rem;font-weight:700;margin-top:.45rem}
+.ramp p span:first-child{color:#C63A31}.ramp p span:last-child{color:#2E7A55}
+@media(max-width:640px){.track{grid-template-columns:minmax(0,1fr);gap:1.1rem;text-align:left}.track::before{left:21px;right:auto;top:22px;bottom:22px;width:3px;height:auto}.track li{display:grid;grid-template-columns:44px minmax(0,1fr);gap:0 1rem;align-items:center;padding:0}.dot{margin:0;grid-row:span 2}}
+</style>
+<section class="hero center" id="top"><div class="wrap">
+  <p class="kicker">The Client Success Cohort</p>
+  <h1>Build a <span class="red">World-Class</span><br>Client Success Team</h1>
+  <p class="lede">A weekly live cohort where client success managers from top agencies solve their hardest client problems together, with me in the room.</p>
+  <div class="cta">
+    <a class="btn" href="#register">Reserve Your Seat in the Next Cohort</a>
+    <p class="josh-contact"><a class="josh-email" href="mailto:josh@97retention.com?subject=Client%20Success%20Cohort">Questions? Email Josh</a></p>
+    <p class="fine">Thursdays, 2:00–3:00 PM ET · Live on Google Meet · For individuals and whole teams</p>
+  </div>
+  <figure class="journey" aria-label="The 12-week path from reactive to proactive">
+    <p class="cap">Your 12-week path to world class</p>
+    <ol class="track">
+      <li><div class="dot">1</div><b>Protect the Book</b><span>Weeks 1–3</span></li>
+      <li><div class="dot">2</div><b>Trusted Advisor</b><span>Weeks 4–6</span></li>
+      <li><div class="dot">3</div><b>Grow Revenue</b><span>Weeks 7–9</span></li>
+      <li><div class="dot">4</div><b>Lead from the Seat</b><span>Weeks 10–12</span></li>
+      <li class="end"><div class="dot">★</div><b>World Class</b><span>Graduation</span></li>
+    </ol>
+    <div class="ramp"><div></div><p><span>Reactive</span><span>Proactive</span></p></div>
+  </figure>
+</div></section>
+
+<style>
+.vision{background:var(--mist)}
+.vgrid{max-width:54rem;margin:0 auto}.vgrid::after{content:"";display:block;clear:both}
+.vgrid .copy p{color:var(--body);margin-top:1rem}
+.vgrid .copy p:first-of-type{margin-top:1.3rem}
+.pull{float:right;width:min(20rem,42%);margin:1.4rem 0 1rem 2.2rem;border-left:4px solid var(--red);padding:.4rem 0 .4rem 1.4rem;font:600 clamp(1.5rem,3vw,2rem)/1.2 var(--serif);letter-spacing:-.01em}
+.pull small{display:block;font:400 1rem/1.5 var(--sans);color:var(--grey);margin-top:1rem;letter-spacing:0}
+.path{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.6rem;font-size:.9rem}
+.path span{background:var(--page);border:1px solid var(--card-b);padding:.35rem .7rem;border-radius:3px}
+.path i{font-style:normal;color:var(--grey);align-self:center}
+.path{clear:both;padding-top:.4rem}@media(max-width:720px){.pull{float:none;width:auto;margin:1.6rem 0}}
+</style>
+<section class="vision" id="vision"><div class="wrap vgrid">
+  <div class="copy">
+    <p class="kicker">Why I built this</p>
+    <h2>You're the most important seat in the agency.</h2>
+    <p>I started my client success journey at L'Oréal USA, just answering phones and helping people. I eventually worked my way up to become the director of the department, but if there is one thing I learned through it all, it's that the people taking care of the customers are the most important piece of the business.</p>
+    <blockquote class="pull">“Without you, all that revenue goes away. That's how important you are.”<small>Josh Koeller, Session 1 of the Client Success Cohort</small></blockquote>
+    <p>Sales is often the focus because it brings in new business. But if your client success team isn't doing their jobs, those sales walk right out the door, and the MRR goes with them.</p>
+    <p>The problem I saw was that most client success teams don't realize how important their role is. The business leaders and owners see it, but they often don't know what to do about it. As a result, their teams are under-trained, under-credited, and stuck reacting to problems instead of getting ahead of them.</p>
+    <p>I created this cohort to change that. Every week, we get in a room with people who are all doing the same job to solve real client problems together, and get a little better. We spend around 12 weeks together learning how to protect your book (retain your clients forever). Then we shift to becoming a trusted advisor and growing revenue. And finally, we discover what it looks like to become a leader within your role and to own the outcomes and KPIs that you produce.</p>
+    <p>The end result is simple: a world-class client success pro who can predict churn before it happens, saves the accounts worth saving, grows the ones that are ready, and walks into any room knowing they're the reason the agency keeps its revenue.</p>
+    <div class="path" aria-label="Josh's career path"><span>Customer service agent</span><i>→</i><span>CX Director</span><i>→</i><span>Agency COO</span><i>→</i><span>Your coach</span></div>
+  </div>
+  
+</div></section>
+
+<style>
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:1.1rem;margin-top:2.6rem;text-align:left}
+.card{background:var(--card);border:1px solid var(--card-b);border-radius:4px;padding:1.5rem}
+.card h3{margin-bottom:.6rem}
+.card p{color:var(--body);font-size:1rem}
+.card .tag{font-size:.8rem;font-weight:700;color:var(--green);margin-bottom:.55rem}
+</style>
+<section id="who"><div class="wrap center">
+  <p class="kicker">Who it's for</p>
+  <h2>Built for the people who keep the clients</h2>
+  <div class="cards">
+    <div class="card"><p class="tag">✔ Client success and account managers</p><h3>You carry the book</h3><p>You manage 10 to 50 accounts and want a room of peers who get it, plus scripts and tools you can use on Monday.</p></div>
+    <div class="card"><p class="tag">✔ CS leads and directors</p><h3>You're building the team</h3><p>Bring your whole team. They level up together, and you get a shared language for signals, saves and growth.</p></div>
+    <div class="card"><p class="tag">✔ Agency owners</p><h3>You want revenue that stays</h3><p>Send your team. Every point of churn they prevent is revenue you don't have to replace with new sales.</p></div>
+  </div>
+</div></section>
+
+<style>
+.how{background:var(--paper)}
+.steps{list-style:none;padding:0;margin:2.6rem 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:1.1rem}
+.steps li{background:var(--page);border:1px solid var(--card-b);border-radius:4px;padding:1.5rem}
+.steps .min{font:700 2.2rem/1 var(--serif);color:var(--red)}
+.steps .min small{font:600 .85rem var(--sans);color:var(--grey);margin-left:.3rem}
+.steps h3{margin:.8rem 0 .5rem}
+.steps p{color:var(--body);font-size:1rem}
+.rules{display:grid;grid-template-columns:repeat(auto-fit,minmax(14rem,1fr));gap:1rem 2rem;margin-top:2.4rem;padding-top:2rem;border-top:1px solid var(--card-b)}
+.rules p{font-size:1rem;color:var(--body)}
+.rules b{display:block;color:var(--ink);font-family:var(--serif);font-size:1.15rem;margin-bottom:.2rem}
+</style>
+<section class="how" id="how"><div class="wrap">
+  <div class="center measure">
+    <p class="kicker">How it works</p>
+    <h2>Join the Most Powerful Hour of Your Week</h2>
+    <p class="lede">Every session follows a similar rhythm so you get the most out of our time together.</p>
+  </div>
+  <ol class="steps">
+    <li><div class="min">10–15<small>min</small></div><h3>The story</h3><p>I share a real story from my years leading CS teams, and one framework for that week's topic.</p></li>
+    <li><div class="min">~40<small>min</small></div><h3>Hot seats</h3><p>Members bring live client situations. Peers from other agencies answer first, we role-play the hard conversations, and I close.</p></li>
+    <li><div class="min">5<small>min</small></div><h3>Commitments</h3><p>Everyone leaves with one action for one client. Next week opens with what happened.</p></li>
+  </ol>
+  <div class="rules">
+    <p><b>What's said here stays here.</b>First names only, never client names. You can be honest about what's really going on.</p>
+    <p><b>Peers before experts.</b>The best answer is usually someone who solved it last month. I go last.</p>
+    <p><b>Nobody leaves without a commitment.</b>The cohort works because you act on it between sessions.</p>
+  </div>
+</div></section>
+
+<style>
+.phases{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1rem;margin-top:2.6rem}
+.phase{background:var(--card);border:1px solid var(--card-b);border-radius:4px;padding:1.4rem;display:flex;flex-direction:column}
+.phase.top{border:2px solid var(--red)}
+.phase .wk{font-size:.82rem;font-weight:700;color:var(--grey)}
+.phase h3{margin:.35rem 0 .9rem}
+.phase ol{margin:0 0 1.1rem;padding:0;list-style:none;font-size:.98rem;flex:1}
+.phase li{padding:.45rem 0;border-top:1px solid var(--card-b)}
+.phase li span{color:var(--red);font-weight:700;margin-right:.4rem}
+.phase .ms{font-size:.9rem;color:var(--body);background:var(--page);border-radius:3px;padding:.7rem .8rem}
+.phase .ms b{display:block;color:var(--green);font-size:.78rem;letter-spacing:.06em;text-transform:uppercase;margin-bottom:.15rem}
+@media(max-width:980px){.phases{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.phases{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="roadmap"><div class="wrap">
+  <div class="center measure">
+    <p class="kicker">The roadmap</p>
+    <h2>My vision to transform each member to world-class</h2>
+    <p class="lede">This proven path builds customer success leaders who are not only solving your clients' problems, but proactively leading them to be more successful through your services.</p>
+  </div>
+  <div class="phases" id="phases"></div>
+</div></section>
+
+<style>
+.result{background:var(--ink);color:var(--page)}
+.result .kicker{color:#E3857E}
+.result h2{color:var(--page)}
+.result .lede{color:light-dark(#C9C7BF,#4A4F52)}
+.outs{display:grid;grid-template-columns:repeat(auto-fit,minmax(18rem,1fr));gap:0 2.5rem;margin-top:2.6rem;counter-reset:o}
+.outs div{border-top:1px solid light-dark(rgba(255,255,255,.18),rgba(0,0,0,.18));padding:1.2rem 0 1.4rem}
+.outs b{font:600 1.3rem/1.2 var(--serif);display:block;margin-bottom:.35rem}
+.outs b::before{counter-increment:o;content:counter(o);color:#E3857E;margin-right:.6rem}
+.outs p{font-size:1rem;color:light-dark(#C9C7BF,#4A4F52)}
+</style>
+<section class="result" id="result"><div class="wrap">
+  <div class="measure center">
+    <p class="kicker">The end result</p>
+    <h2>A client success pro who can predict churn, proactively advise, and grow their book</h2>
+    <p class="lede">After 12 weeks, every member can:</p>
+  </div>
+  <div class="outs">
+    <div><b>See risk early</b><p>Spot the hidden signals weeks before a client says a word, and score every account objectively, not by gut feel.</p></div>
+    <div><b>Save accounts</b><p>Turn an at-risk client around in one honest conversation, before the cancellation email ever gets written.</p></div>
+    <div><b>Advise, not just serve</b><p>Run strategic reviews tied to the client's business goals, and set boundaries without hurting the relationship.</p></div>
+    <div><b>Grow the book</b><p>Spot when a client is ready for more, start renewals early, and ask for referrals with confidence.</p></div>
+    <div><b>Prove their value</b><p>Show leadership exactly what their book is worth in revenue protected and grown.</p></div>
+    <div><b>Tell their story</b><p>Explain their impact in three minutes, for the next raise, promotion or role.</p></div>
+  </div>
+</div></section>
+
+<style>
+.get{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(2rem,5vw,4rem);align-items:start}
+.get ul{list-style:none;padding:0;margin:1.4rem 0 0}
+.get li{padding:.85rem 0 .85rem 2rem;border-top:1px solid var(--rule);position:relative;color:var(--body);font-size:1.02rem}
+.get li::before{content:"✔";position:absolute;left:0;top:.85rem;color:var(--green);font-weight:700}
+.get li b{color:var(--ink)}
+.quote{background:var(--card);border:1px solid var(--card-b);border-radius:4px;padding:1.5rem;margin:0 0 1rem}
+.quote p{font:600 1.2rem/1.35 var(--serif)}
+.quote cite{display:block;font-style:normal;font-size:.9rem;color:var(--grey);margin-top:.7rem}
+@media(max-width:820px){.get{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="get"><div class="wrap get">
+  <div>
+    <p class="kicker">What you get</p>
+    <h2>Everything you need to keep the clients you've earned</h2>
+    <ul>
+      <li><b>A live 60-minute session every week</b>, coached by me, with peers from other agencies who face the same clients you do.</li>
+      <li><b>A tool every week:</b> scorecards, scripts and templates such as the Hidden Signals Field Guide and the Score It, Save It worksheet.</li>
+      <li><b>Hot seat time on your real clients</b>, including live role-play of the hard conversations before you have them.</li>
+      <li><b>Accountability.</b> One commitment a week, with a room that asks how it went.</li>
+      <li><b>One flat price for your whole team.</b> $1,500 a month for founding members, no matter how many people you bring, and that rate is yours for good.</li>
+    </ul>
+  </div>
+  <div>
+    <p class="kicker">From the founding members</p>
+    <blockquote class="quote"><p>“Super valuable. My ears picked up at how to sharpen your skills and build on revenue generation as part of the team.”</p><cite>Client strategist, digital marketing agency</cite></blockquote>
+    <blockquote class="quote"><p>“It's nice to hear that people have the same experiences, and then put our heads together to come to a solution that works for everyone.”</p><cite>Founding member, digital marketing agency</cite></blockquote>
+  </div>
+</div></section>
+
+<style>
+.price{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:1.4rem;margin-top:2.6rem;align-items:stretch}
+.plan{background:var(--page);border:2px solid var(--ink);padding:clamp(1.4rem,3vw,2rem);display:flex;flex-direction:column}
+.plan .tag{font-size:.8rem;font-weight:700;color:var(--green);letter-spacing:.06em;text-transform:uppercase}
+.plan .amt{font:700 clamp(3rem,7vw,4.2rem)/1 var(--serif);margin:.6rem 0 .2rem;letter-spacing:-.02em}
+.plan .amt small{font:600 1rem var(--sans);color:var(--grey);letter-spacing:0;margin-left:.3rem}
+.plan .sub{color:var(--body);font-weight:600}
+.plan ul{list-style:none;padding:0;margin:1.2rem 0 1.5rem;flex:1}
+.plan li{padding:.55rem 0 .55rem 1.7rem;border-top:1px solid var(--rule);position:relative;font-size:1rem;color:var(--body)}
+.plan li::before{content:"✔";position:absolute;left:0;color:var(--green);font-weight:700}
+.plan .btn{text-align:center}
+.loss{background:var(--card);border:1px solid var(--card-b);border-radius:4px;padding:clamp(1.4rem,3vw,2rem)}
+.loss h3{margin-bottom:.4rem}
+.loss>p{color:var(--body);font-size:1rem}
+.calc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:1rem;margin:1.3rem 0}
+.calc label{font-size:.88rem}
+.money{position:relative}.money span{position:absolute;left:.8rem;top:50%;transform:translateY(-50%);color:var(--grey)}.money input{padding-left:1.6rem}
+.out{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:1rem}
+.out div{background:var(--page);border-radius:3px;padding:1rem}
+.out b{display:block;font:700 clamp(1.6rem,4vw,2.1rem)/1.1 var(--serif)}
+.out .bad b{color:var(--red)}.out .good b{color:var(--green)}
+.out span{font-size:.88rem;color:var(--body)}
+.verdict{margin-top:1rem;font-weight:600;font-size:1.02rem}
+.ex{font-size:.82rem;color:var(--grey);margin-top:.6rem}
+@media(max-width:820px){.price{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:480px){.calc,.out{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="pricing"><div class="wrap">
+  <div class="center measure">
+    <p class="kicker">Investment</p>
+    <h2>One price for your whole team</h2>
+    <p class="lede">Bring one person or your entire client success department. The price doesn't change, and founding members keep it for good.</p>
+  </div>
+  <div class="price">
+    <div class="plan">
+      <p class="tag">Founding member</p>
+      <p class="amt">$1,500<small>/ month</small></p>
+      <p class="sub">Flat rate, unlimited team members. Founding members keep this price for good.</p>
+      <ul>
+        <li>A live 60-minute session every week on Google Meet</li>
+        <li>Hot seats and role-play on your real clients</li>
+        <li>A new tool every week: scorecards, scripts and templates</li>
+        <li>The full 12-week roadmap to world class</li>
+        <li>Peers from other agencies who face the same clients you do</li>
+        <li><b style="color:var(--ink)">Locked in for life:</b> your rate never goes up as long as you stay a member</li>
+      </ul>
+      <a class="btn" href="#register">Reserve Your Team's Seats</a>
+    </div>
+    <div class="loss">
+      <h3>What one lost client costs you</h3>
+      <p>Every client that churns takes its monthly retainer, and every month after it, out the door. Plug in your numbers.</p>
+      <div class="calc">
+        <div><label for="mrr">Average client retainer (per month)</label><div class="money"><span>$</span><input id="mrr" type="number" min="0" step="100" value="2500" inputmode="numeric"></div></div>
+        <div><label for="lost">Clients lost in a year</label><input id="lost" type="number" min="0" step="1" value="3" inputmode="numeric"></div>
+      </div>
+      <div class="out">
+        <div class="bad"><b id="o-lost">$90,000</b><span>revenue walking out the door each year</span></div>
+        <div class="good"><b>$18,000</b><span>a full year of the cohort for your whole team</span></div>
+      </div>
+      <p class="verdict" id="o-verdict">Save just one of those clients and the cohort pays for itself 1.7 times over.</p>
+      <p class="ex">Starting values are examples. Lost revenue counts 12 months per client.</p>
+    </div>
+  </div>
+</div></section>
+
+<style>
+.reg{background:var(--paper)}
+form{max-width:44rem;margin:2.4rem auto 0;background:var(--page);border:2px solid var(--ink);padding:clamp(1.25rem,4vw,2.25rem);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:1.1rem 1.2rem}
+.full{grid-column:1/-1}
+label{display:block;font-size:.92rem;font-weight:600;margin-bottom:.35rem}
+label em{font-style:normal;color:var(--grey);font-weight:400}
+input,select,textarea{width:100%;font:16px/1.4 var(--sans);color:var(--ink);background:var(--page);border:1px solid var(--card-b);border-radius:3px;padding:.75rem .8rem;min-height:44px}
+textarea{min-height:6rem;resize:vertical}
+fieldset{border:0;padding:0;margin:0}
+.seg{display:grid;grid-template-columns:1fr 1fr;gap:.6rem}
+.seg label{display:flex;align-items:center;gap:.6rem;border:1px solid var(--card-b);border-radius:3px;padding:.8rem;margin:0;cursor:pointer;font-weight:600;min-height:44px}
+.seg input{width:auto;min-height:0;accent-color:var(--green)}
+.seg label:has(input:checked){border-color:var(--green);background:light-dark(#eef6f1,#1f2d26)}
+.team-only{display:none}
+form.team .team-only{display:block}
+form .btn{width:100%;font-size:1.05rem}
+.msg{grid-column:1/-1;font-size:.95rem;color:var(--body)}
+.done{max-width:44rem;margin:2.4rem auto 0;background:var(--page);border:2px solid var(--green);padding:2rem;text-align:center}
+.done h3{color:var(--green);margin-bottom:.6rem}
+@media(max-width:600px){form{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="reg" id="register"><div class="wrap">
+  <div class="center measure">
+    <p class="kicker">Join the next cohort</p>
+    <h2>Reserve your seat, or your team's</h2>
+    <p class="lede">Seats are limited so every member gets time in the hot seat. Register below and I'll follow up with the schedule, your Google Meet link and founding-member pricing.</p>
+  </div>
+  <div class="cohort-ghl">
+  <iframe
+    src="https://api.leadconnectorhq.com/widget/form/kSC59uQLqRI8Oih8zgbx"
+    style="display:block;width:100%;height:874px;border:none;border-radius:4px"
+    id="inline-kSC59uQLqRI8Oih8zgbx"
+    data-layout="{'id':'INLINE'}"
+    data-trigger-type="alwaysShow"
+    data-trigger-value=""
+    data-activation-type="alwaysActivated"
+    data-activation-value=""
+    data-deactivation-type="neverDeactivate"
+    data-deactivation-value=""
+    data-form-name="Client Success Cohort Registration"
+    data-height="874"
+    data-layout-iframe-id="inline-kSC59uQLqRI8Oih8zgbx"
+    data-form-id="kSC59uQLqRI8Oih8zgbx"
+    data-cookie-consent="true"
+    data-cookie-consent-provider="auto"
+    title="Client Success Cohort Registration">
+  </iframe>
+  <script src="https://link.msgsndr.com/js/form_embed.js"></script>
+  </div>
+</div></section>
+
+<style>
+footer{border-top:1px solid var(--rule);padding:2rem 0;font-size:.9rem;color:var(--grey)}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap}
+footer a{color:var(--ink)}
+</style>
+<footer><div class="wrap">
+<a class="logo" aria-label="97retention, home" href="https://97retention.com/"><span class="mark">97%</span><span class="word">retention</span></a>
+<nav aria-label="Footer"><a href="https://97retention.com/#flywheel">How it works</a><a href="https://97retention.com/art-of-retention">Podcast</a><a href="mailto:josh@97retention.com?subject=Client%20Success%20Cohort">Email Josh</a></nav>
+<span>© 2026 97retention</span>
+</div></footer>
+
+<style>
+/* Match the live 97retention.com site */
+:root,:root[data-theme=light],:root[data-theme=dark]{color-scheme:light;--page:#fff;--paper:#FBF6E3;--ink:#22282B;--body:#4A4F52;--red:#C63A31;--grey:#8A8578;--rule:#E2DED2;--card:#F4F2EC;--card-b:#E4E0D6;--mist:#F2F1EC}
+header{position:sticky;top:0;z-index:40;background:var(--page);border-bottom:1px solid var(--rule)}
+header .bar{min-height:68px}
+.logo{display:inline-flex;align-items:center;gap:.6rem;text-decoration:none;color:var(--ink)}
+.logo .mark{font-family:var(--serif);font-weight:700;color:var(--red);font-size:1.8rem;line-height:1;letter-spacing:-.03em}
+.logo .word{font-family:var(--sans);font-weight:600;font-size:.72rem;letter-spacing:.19em;text-transform:uppercase;color:var(--ink)}
+header nav a{color:var(--ink)}
+header nav a:hover{color:var(--green-deep);text-decoration:none}
+header nav a.btn{color:#fff}
+.josh-contact{margin-top:1rem}
+.josh-email{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:.7rem 1.2rem;border:1.5px solid var(--green);border-radius:3px;color:var(--green-deep);font:600 1rem/1.2 var(--sans);text-decoration:none}
+.josh-email:hover{background:var(--green);color:#fff}
+footer{border-top:1px solid var(--rule);padding-block:2.25rem;font-size:.92rem;color:var(--grey)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:1rem 2rem;align-items:center;justify-content:center;text-align:center}
+footer nav{display:flex;flex-wrap:wrap;justify-content:center;gap:1.35rem}
+footer a{color:var(--ink);text-decoration:none}
+@media(max-width:1100px){header nav a:not(.btn){display:none}}
+[hidden]{display:none!important}
+</style>
+<script>
+{
+const phases=[
+  {wk:'Weeks 1–3',name:'Protect the Book',s:['Hidden Signals','The Save Conversation','Onboarding That Sticks'],ms:'A risk list for your book and one save conversation run'},
+  {wk:'Weeks 4–6',name:'Trusted Advisor',s:['Hard Conversations','Scope and Boundaries','Strategic Reviews That Prove Value'],ms:'Lead one strategic review with a client'},
+  {wk:'Weeks 7–9',name:'Grow Revenue',s:['Expansion Without Selling','Renewals and Price Increases','Referrals and Case Studies'],ms:'Source one revenue opportunity from your own book'},
+  {wk:'Weeks 10–12',name:'Lead from the Seat',s:['Measuring Your Value','Earning a Seat at the Table','Capstone: Your Book-of-Business Story'],ms:'Present your story and graduate as a founding member',top:1}
+];
+let n=0;
+document.getElementById('phases').innerHTML=phases.map(p=>`<div class="phase${p.top?' top':''}"><div class="wk">${p.wk}</div><h3>${p.name}</h3><ol>${p.s.map(t=>`<li><span>${++n}</span>${t}</li>`).join('')}</ol><div class="ms"><b>${p.top?'Graduation':'Milestone'}</b>${p.ms}</div></div>`).join('');
+
+const fmt=n=>'$'+Math.round(n).toLocaleString('en-US');
+const calc=()=>{const m=Math.max(0,+document.getElementById('mrr').value||0),l=Math.max(0,+document.getElementById('lost').value||0),yr=m*12;
+  document.getElementById('o-lost').textContent=fmt(yr*l);
+  const x=yr/18000;document.getElementById('o-verdict').textContent=m>0?(x>=1?`Save just one of those clients and the cohort pays for itself ${x.toFixed(1)} times over.`:`Saving one client covers ${Math.round(x*100)}% of a year in the cohort. Saving ${Math.ceil(18000/yr)} covers all of it.`):'Enter your average retainer to see the math.';};
+['mrr','lost'].forEach(i=>document.getElementById(i).addEventListener('input',calc));calc();
+}
+</script>
+</body>
+</html>
